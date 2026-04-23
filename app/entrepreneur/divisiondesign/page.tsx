@@ -51,7 +51,7 @@ export default function DivisionDesignPage() {
                 <h3 className="text-white text-2xl md:text-3xl font-bold mb-8 font-bebas leading-tight">
                   Creating delightful design experiences that bring joy to users.
                 </h3>
-                
+
                 <div className="flex flex-col-reverse md:grid md:grid-cols-2 gap-12 md:gap-16 lg:gap-20 items-center mb-12">
                   <div className="space-y-6 text-gray-300 text-lg md:text-xl leading-relaxed font-montserrat">
                     <p>
@@ -64,7 +64,7 @@ export default function DivisionDesignPage() {
                       From brand identity and visual design to user experience and interface design, DivisionDesign delivers creative solutions that not only look stunning but also solve real business problems and create meaningful connections with users.
                     </p>
                   </div>
-                  
+
                   <div className="relative">
                     <div className="w-full h-80 md:h-96 lg:h-[500px] rounded-2xl overflow-hidden bg-gradient-to-br from-pink-600 to-purple-600 flex items-center justify-center">
                       <Palette className="text-white text-8xl" />
@@ -87,7 +87,7 @@ export default function DivisionDesignPage() {
           <div className="px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 py-16 md:py-24">
             <div className="max-w-7xl mx-auto">
               <h2 className="text-white font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bebas uppercase tracking-wide mb-16 text-center break-words">DESIGN SERVICES</h2>
-              
+
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12 mb-20 max-w-6xl mx-auto">
                 {/* Feature 1 */}
                 <div className="text-center">
@@ -171,7 +171,7 @@ export default function DivisionDesignPage() {
           </div>
 
           {/* SCALING THE UNSCALABLE Section */}
-          <SubscribeSection 
+          <SubscribeSection
             heading="SCALING THE UNSCALABLE"
             title="I write about scaling service-based businesses in my newsletter. Subscribe below."
             placeholder="Mail"
@@ -182,4 +182,4 @@ export default function DivisionDesignPage() {
           <Footer />
     </SharedBackground>
   )
-} 
+}
